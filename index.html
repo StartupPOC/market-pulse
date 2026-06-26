@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#155638">
+    <title>MarketPulse | Morning Market Brief</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./styles.css?v=editorial-9">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#today" aria-label="MarketPulse home">
+        <span class="brand-wave" aria-hidden="true"></span>
+        <span class="brand-word">MARKET<span> PULSE</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="is-active" href="#today">Today</a>
+        <a href="#markets">Markets</a>
+        <a href="#ideas">Ideas</a>
+        <a href="#risk">Risk</a>
+        <a href="#archive">Archive</a>
+      </nav>
+      <div class="header-actions">
+        <button id="subscribeTopButton" class="subscribe-button" type="button">Subscribe</button>
+        <button class="profile-button" type="button" aria-label="Account">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.5"></circle>
+            <path d="M5.5 20c1.2-4 4-6 6.5-6s5.3 2 6.5 6"></path>
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <main id="today" class="report-shell">
+      <section class="hero-section" aria-labelledby="pageTitle">
+        <p class="date-line" id="dateLine">TUE, 23 JUNE 2026</p>
+        <h1 id="pageTitle">Morning Market Brief</h1>
+        <p class="hero-summary" id="heroSummary">
+          Indian equities enter the session with mixed global cues, selective leadership and watchful institutional flows.
+          Stay selective and protect capital.
+        </p>
+        <div class="mood-row">
+          <strong id="heroMood">NEUTRAL TO BULLISH</strong>
+          <span id="moodReason">Global cues supportive, but local follow-through still required.</span>
+        </div>
+        <p class="data-cut">Data cut: <span id="dataTimestamp">23 Jun 2026, 08:45 IST</span></p>
+      </section>
+
+      <section class="metric-strip" aria-label="Market metrics">
+        <article>
+          <span>Nifty 50</span>
+          <strong id="metricNifty">25,410</strong>
+          <small class="positive">+0.38% indicative</small>
+        </article>
+        <article>
+          <span>Bank Nifty</span>
+          <strong id="metricBank">56,800</strong>
+          <small class="positive">+0.22% indicative</small>
+        </article>
+        <article>
+          <span>GIFT Nifty</span>
+          <strong id="metricGift">25,410</strong>
+          <small id="metricGiftNote">Pre-open indication</small>
+        </article>
+        <article>
+          <span>Opening bias</span>
+          <strong id="metricBias">Bullish Open</strong>
+          <small>Range: 25,320-25,470</small>
+        </article>
+      </section>
+
+      <section id="news" class="editorial-section split-heading" aria-labelledby="mattersTitle">
+        <div>
+          <h2 id="mattersTitle">What matters this morning</h2>
+        </div>
+        <p>Three developments with the highest potential market impact.</p>
+        <div class="numbered-list" id="mattersList"></div>
+      </section>
+
+      <section id="markets" class="editorial-section" aria-labelledby="marketsTitle">
+        <div class="split-heading">
+          <h2 id="marketsTitle">Markets at a glance</h2>
+          <p>Global cues, commodities, currency and bond checks before the Indian open.</p>
+        </div>
+        <div class="market-grid" id="marketGrid"></div>
+      </section>
+
+      <section id="ideas" class="editorial-section trade-section" aria-labelledby="tradeTitle">
+        <div class="split-heading">
+          <h2 id="tradeTitle">Today's trade plan</h2>
+          <p>One high-conviction idea. Risk defined. Plan clear.</p>
+        </div>
+        <div class="trade-layout">
+          <div class="trade-main">
+            <p class="section-kicker">Trade of the day</p>
+            <h3 id="tradeName">L&amp;T</h3>
+            <p id="tradeReason">Institutional favorite with strong trend structure and high delivery interest.</p>
+            <div class="trade-levels">
+              <div><span>Entry</span><strong id="tradeEntry">Above 3,720</strong></div>
+              <div><span>Stop</span><strong class="negative" id="tradeStop">3,585</strong></div>
+              <div><span>Targets</span><strong id="tradeTarget">3,960</strong></div>
+              <div><span>Conviction</span><strong id="tradeScore">8 / 10</strong></div>
+            </div>
+          </div>
+          <aside class="deployment-card">
+            <h3>Capital deployment</h3>
+            <dl>
+              <div><dt>Swing</dt><dd>Defensive - 25%</dd></div>
+              <div><dt>Options</dt><dd>Defensive - 10%</dd></div>
+              <div><dt>Risk per trade</dt><dd>0.5%</dd></div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section id="risk" class="editorial-section sector-section" aria-labelledby="sectorTitle">
+        <div class="split-heading">
+          <h2 id="sectorTitle">Sector rotation</h2>
+          <p>Strength bars make leadership and weakness visible at a glance.</p>
+        </div>
+        <div class="sector-legend" aria-label="Sector strength legend">
+          <span class="legend strongest">Strongest</span>
+          <span class="legend strong">Strong</span>
+          <span class="legend improving">Improving</span>
+          <span class="legend weak">Weak</span>
+        </div>
+        <div class="sector-bars" id="sectorRows"></div>
+      </section>
+
+      <section class="editorial-section verdict-section" aria-labelledby="verdictTitle">
+        <div class="split-heading">
+          <h2 id="verdictTitle">Final verdict</h2>
+          <p>The five decisions to carry into the session.</p>
+        </div>
+        <div class="verdict-list" id="verdictList"></div>
+      </section>
+
+      <section class="subscribe-band" aria-labelledby="subscribeBandTitle">
+        <div>
+          <h2 id="subscribeBandTitle">Never miss the morning brief.</h2>
+          <p>One alert when the new daily edition is ready.</p>
+        </div>
+        <button id="subscribeBandButton" type="button">Get mobile alerts</button>
+      </section>
+
+      <section id="archive" class="sources-row" aria-label="Sources">
+        <strong>Sources</strong>
+        <span>AP Global Markets</span>
+        <span>Nifty close</span>
+        <span>FII / DII reference</span>
+        <button id="copyPromptButton" type="button">Copy data prompt</button>
+        <button id="openAdminButton" type="button">Update brief</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand compact" href="#today" aria-label="MarketPulse home">
+        <span class="brand-wave" aria-hidden="true"></span>
+        <span class="brand-word">MARKET<span>PULSE</span></span>
+      </a>
+      <p>Independent market intelligence for educational use only.</p>
+      <small>© 2026 Market Pulse Desk</small>
+    </footer>
+
+    <dialog id="subscribeDialog" class="report-dialog">
+      <form method="dialog">
+        <div class="dialog-head">
+          <h2>Subscribe to update alerts</h2>
+          <button aria-label="Close" class="dialog-close" value="close" type="submit">×</button>
+        </div>
+      </form>
+      <p class="dialog-copy">Free browser alerts on this device, plus an exportable subscriber list for email tools.</p>
+      <form id="subscribeForm" class="subscribe-form">
+        <label for="emailInput">Email address</label>
+        <input id="emailInput" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+        <label class="check-row">
+          <input id="browserAlerts" type="checkbox">
+          <span>Enable browser alerts</span>
+        </label>
+        <label class="check-row">
+          <input id="emailDigest" type="checkbox" checked>
+          <span>Email digest list</span>
+        </label>
+        <button type="submit">Subscribe</button>
+      </form>
+      <div class="dialog-actions">
+        <button id="sendTestButton" type="button">Send test alert</button>
+        <button id="exportCsvButton" type="button">Export CSV</button>
+      </div>
+      <p class="microcopy" id="subscribeStatus">No subscribers saved in this browser yet.</p>
+    </dialog>
+
+    <dialog id="adminDialog" class="report-dialog admin-dialog">
+      <form method="dialog">
+        <div class="dialog-head">
+          <h2>Update market brief data</h2>
+          <button aria-label="Close" class="dialog-close" value="close" type="submit">×</button>
+        </div>
+      </form>
+      <p class="dialog-copy">Paste strict JSON generated from the data prompt, then publish locally.</p>
+      <textarea id="jsonInput" spellcheck="false" aria-label="Market brief JSON input"></textarea>
+      <div class="dialog-actions">
+        <button id="loadSampleButton" type="button">Load sample JSON</button>
+        <button id="publishButton" type="button">Publish update</button>
+      </div>
+      <p class="microcopy" id="adminStatus"></p>
+    </dialog>
+
+    <template id="promptTemplate"># MORNING MARKET BRIEF (V2)
+
+Act like a professional trader, hedge fund manager, institutional analyst, and proprietary trading desk.
+Use the latest market data available before market open. State the timestamp of the data being used.
+If any data (GIFT Nifty, FII/DII, OI, IV, global markets, news, etc.) is unavailable or stale, explicitly state that instead of assuming.
+
+Return the brief as strict JSON matching:
+{
+  "timestamp": "DD MMM YYYY, HH:mm IST",
+  "mood": "Bullish | Neutral | Bearish | Neutral to bullish",
+  "giftNifty": {"level": "...", "gap": "...", "range": "...", "classification": "...", "freshness": "..."},
+  "globalConclusion": "...",
+  "markets": {"us": [{"name": "...", "level": "...", "move": "...", "sentiment": "..."}], "asia": []},
+  "assets": [{"name": "Crude Oil", "value": "...", "trend": "...", "impact": "...", "sentiment": "..."}],
+  "news": [{"headline": "...", "impacted": "...", "impact": "Positive | Negative | Neutral"}],
+  "levels": [{"index": "Nifty", "support1": "...", "support2": "...", "resistance1": "...", "resistance2": "...", "trend": "...", "reason": "..."}],
+  "flows": [{"label": "FII Cash", "value": "...", "note": "...", "status": "fresh | stale | unavailable"}],
+  "sectors": {"strongest": [], "improving": [], "weakening": [], "weakest": []},
+  "watchlist": [{"stock": "...", "sector": "...", "entry": "...", "stop": "...", "target": "...", "score": 1, "reason": "..."}]
+}</template>
+
+    <script src="./app.js?v=editorial-1"></script>
+  </body>
+</html>
