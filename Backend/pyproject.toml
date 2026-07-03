@@ -1,0 +1,26 @@
+[project]
+name = "morning-market-brief"
+version = "0.1.0"
+description = "Backend for automated Morning Market Brief v2 for Indian stock market trading"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.111.0",
+  "uvicorn[standard]>=0.30.0",
+  "pydantic>=2.7.0",
+  "pydantic-settings>=2.3.0",
+  "sqlalchemy>=2.0.30",
+  "psycopg[binary]>=3.1.19",
+  "apscheduler>=3.10.4",
+  "httpx>=0.27.0",
+  "openai>=1.40.0",
+  "python-dateutil>=2.9.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

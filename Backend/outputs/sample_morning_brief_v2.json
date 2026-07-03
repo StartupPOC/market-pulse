@@ -1,0 +1,97 @@
+{
+  "report_type": "morning_market_brief",
+  "version": "v2",
+  "report_date": "2026-06-29",
+  "generated_at": "2026-06-29T08:05:00+05:30",
+  "market_status": "pre_market",
+  "data_timestamp_summary": {
+    "nifty_close": "Data unavailable",
+    "bank_nifty_close": "Data unavailable",
+    "gift_nifty": "Data unavailable",
+    "fii_dii_cash_flows": "Data unavailable",
+    "sector_index_performance": "Data unavailable",
+    "fno_universe": "Data unavailable"
+  },
+  "data_quality_summary": {
+    "verified_count": 0,
+    "stale_fields": [],
+    "unavailable_fields": [
+      "nifty_close",
+      "bank_nifty_close",
+      "gift_nifty",
+      "fii_dii_cash_flows",
+      "sector_index_performance",
+      "fno_universe"
+    ],
+    "critical_unavailable": [
+      "bank_nifty_close",
+      "fii_dii_cash_flows",
+      "fno_universe",
+      "gift_nifty",
+      "nifty_close",
+      "sector_index_performance"
+    ],
+    "critical_stale": [],
+    "warnings": [
+      "Critical data unavailable; high-conviction trade recommendations must be suppressed."
+    ]
+  },
+  "market_summary": {
+    "verified_data": {},
+    "analysis_inference": "Data unavailable",
+    "unavailable_data": [
+      "nifty_close",
+      "bank_nifty_close",
+      "gift_nifty",
+      "fii_dii_cash_flows",
+      "sector_index_performance",
+      "fno_universe"
+    ]
+  },
+  "overnight_global_cues": {
+    "verified_data": {},
+    "analysis_inference": "Data unavailable"
+  },
+  "upcoming_macro_events": [],
+  "major_news": [],
+  "institutional_activity": {
+    "verified_data": {},
+    "analysis_inference": "Data unavailable"
+  },
+  "sector_rotation": {
+    "verified_data": {},
+    "analysis_inference": "Data unavailable"
+  },
+  "stocks_showing_genuine_strength": [],
+  "btst_candidates": [],
+  "swing_candidates": [],
+  "fo_watchlist": [],
+  "stocks_to_avoid": [],
+  "review_previous_recommendations": [],
+  "trade_of_the_day": null,
+  "sector_of_the_day": {
+    "sector": "Data unavailable",
+    "reason": "Data unavailable"
+  },
+  "biggest_risk_today": {
+    "risk": "Critical data unavailable",
+    "reason": "Required market data has not been verified."
+  },
+  "nifty_bias": {
+    "bias": "Data unavailable",
+    "reason": "Data unavailable"
+  },
+  "capital_deployment_plan": {
+    "trading_capital": "3000000 INR",
+    "swing_capital": "2500000 INR",
+    "options_capital": "500000 INR",
+    "recommended_deployment": "0% until critical data is verified"
+  },
+  "confidence_summary": {
+    "confidence": "low",
+    "warnings": [
+      "Critical data unavailable; high-conviction trade recommendations must be suppressed."
+    ],
+    "note": "Sample conservative fallback. No market data was invented."
+  }
+}
